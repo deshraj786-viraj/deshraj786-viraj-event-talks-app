@@ -1,0 +1,38 @@
+[
+  {
+    "title": "The Future of JavaScript Frameworks",
+    "speakers": ["Jane Doe"],
+    "categories": ["JavaScript", "Web Development", "Frontend"],
+    "description": "A deep dive into the trends shaping the future of JavaScript frameworks, from reactivity models to build tooling."
+  },
+  {
+    "title": "Advanced CSS Grid and Flexbox",
+    "speakers": ["John Smith"],
+    "categories": ["CSS", "Web Design", "Frontend"],
+    "description": "Learn how to create complex and responsive layouts with advanced techniques for CSS Grid and Flexbox."
+  },
+  {
+    "title": "Building Scalable APIs with Node.js",
+    "speakers": ["Emily White", "James Brown"],
+    "categories": ["Node.js", "Backend", "API"],
+    "description": "Explore patterns and best practices for building scalable and maintainable APIs with Node.js and Express."
+  },
+  {
+    "title": "State Management in Modern Web Apps",
+    "speakers": ["Michael Green"],
+    "categories": ["State Management", "JavaScript", "Frontend"],
+    "description": "A comparative analysis of different state management libraries and patterns for large-scale applications."
+  },
+  {
+    "title": "Web Performance Optimization",
+    "speakers": ["Sarah Blue"],
+    "categories": ["Web Performance", "Frontend"],
+    "description": "Techniques and tools for making your websites faster and more efficient, from image optimization to code splitting."
+  },
+  {
+    "title": "Introduction to WebAssembly",
+    "speakers": ["David Black", "Chris Gray"],
+    "categories": ["WebAssembly", "Web Development"],
+    "description": "Discover how WebAssembly is changing the web by enabling near-native performance for web applications."
+  }
+]
